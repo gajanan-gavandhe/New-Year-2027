@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memories | Happy New Year 2027</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Smooth page entrance */
+main {
+    animation: pageEnter 1s ease-out both;
+}
+
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Heading animation */
+section h2 {
+    animation: headingReveal 1.2s ease both;
+}
+
+@keyframes headingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Photo entrance animation */
+.grid figure {
+    opacity: 0;
+    animation: photoReveal 0.9s ease forwards;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.grid figure:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.grid figure:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.grid figure:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.grid figure:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+@keyframes photoReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.92);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Hover photo effect */
+.grid figure:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+}
+
+/* Smooth image zoom */
+.grid figure img {
+    transition: transform 0.5s ease;
+}
+
+.grid figure:hover img {
+    transform: scale(1.07);
+}
+
+/* Caption animation */
+.grid figcaption {
+    transition: color 0.3s ease;
+}
+
+.grid figure:hover figcaption {
+    color: #d94f7b;
+}
+
+/* Surprise button animation */
+.next {
+    animation: buttonAppear 1s ease 1.2s both;
+}
+
+@keyframes buttonAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(217,79,123,0.3);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="special.html">Our photo</a>
+<a href="memories.html" aria-current="page">Beautiful You 🦋</a>
+<a href="surprise.html">Surprise</a>
+</nav>
+
+<main>
+  <section>
+    <h2>Four little memories</h2>
+
+    <div class="grid">
+
+      <figure>
+        <img src="images/saree.jpg" alt="In a purple saree under a tree">
+        <figcaption>Graceful in purple</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/smile.jpg" alt="Smiling over her shoulder">
+        <figcaption>The smile I wait for</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/moments.jpg" alt="Collage of shy smiles">
+        <figcaption>Every shy little moment</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/butterfly.jpg" alt="With a glowing butterfly">
+        <figcaption>You make life magical</figcaption>
+      </figure>
+
+    </div>
+
+    <p class="next">
+      <a class="btn" href="surprise.html">Go to your surprise</a>
+    </p>
+
+  </section>
+</main>
+
+<footer>
+May 2027 bring us more laughter, more memories and more time together. ❤
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
